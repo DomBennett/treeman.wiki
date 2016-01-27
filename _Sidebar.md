@@ -13,18 +13,18 @@
 * [Simulating](https://github.com/DomBennett/treeman/wiki/Simulating)
 * [Phylogenetic turnover](https://github.com/DomBennett/treeman/wiki/Phylogenetic-turnover)
 
-### Classes
+## Classes
 * [Node](https://github.com/DomBennett/treeman/wiki/Node-class)
 * [TreeMan](https://github.com/DomBennett/treeman/wiki/TreeMan-class)
 * [TreeMen](https://github.com/DomBennett/treeman/wiki/TreeMen-class)
 
-### Methods
+## Methods
 * [get methods](https://github.com/DomBennett/treeman/wiki/get-methods)
 * [set methods](https://github.com/DomBennett/treeman/wiki/set-methods)
 * [manip methods](https://github.com/DomBennett/treeman/wiki/manip-methods)
 * [calc methods](https://github.com/DomBennett/treeman/wiki/calc-methods)
 
-### Style and development
+## Style and development
 * [Contributing](https://github.com/DomBennett/treeman/wiki/Contributing)
 * [Naming convention](https://github.com/DomBennett/treeman/wiki/Naming-convention)
 * [Testing](https://github.com/DomBennett/treeman/wiki/Testing)
