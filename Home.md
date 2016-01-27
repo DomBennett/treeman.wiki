@@ -14,7 +14,7 @@ install_github('dombennett/treeman')
 
 **Terminology and structure**
 
-![tree-labels](https://raw.githubusercontent.com/DomBennett/treeman/master/other/tree-labels.jpeg)
+![tree-labels](https://raw.githubusercontent.com/DomBennett/treeman/master/other/tree-labels.jpg)
 
 The `treeman` package contains a `TreeMan` class that encodes a phylogenetic tree as a list of nodes, each with a unique ID. The above diagram indicates how a tree (A) is described (B) and how an example node is described (C). Key terms that `treeman` uses are *span* to refer to the length of the preceding branch of a node, *pre-node ID* or *prid* to refer to the parent node's ID and *post-node ID* or *ptid* to refer to the directly descending node IDs. 
 
