@@ -1,6 +1,17 @@
-## Intuitive and efficient manipulation of phylogenetic trees in R
+## Intuitive and efficient tree manipulation
 
-Please visit the pages below for information of this package's different elements.
+### Quick guides
+* [Check key tree stats](https://github.com/DomBennett/treeman/wiki/Tree-stats)
+* [Reading and writing](https://github.com/DomBennett/treeman/wiki/Reading-and-writing)
+* [Getting](https://github.com/DomBennett/treeman/wiki/Getting)
+* [Setting](https://github.com/DomBennett/treeman/wiki/Setting)
+* [Manipulating](https://github.com/DomBennett/treeman/wiki/Manipulating)
+* [Calculating](https://github.com/DomBennett/treeman/wiki/Calculating)
+
+### Example cases
+* [Pinning tips](https://github.com/DomBennett/treeman/wiki/Pinning-tips)
+* [Simulating](https://github.com/DomBennett/treeman/wiki/Simulating)
+* [Phylogenetic turnover](https://github.com/DomBennett/treeman/wiki/Phylogenetic-turnover)
 
 ### Classes
 * [Node](https://github.com/DomBennett/treeman/wiki/Node-class)
@@ -10,10 +21,9 @@ Please visit the pages below for information of this package's different element
 ### Methods
 * [get methods](https://github.com/DomBennett/treeman/wiki/get-methods)
 * [set methods](https://github.com/DomBennett/treeman/wiki/set-methods)
+* [manip methods](https://github.com/DomBennett/treeman/wiki/manip-methods)
 * [calc methods](https://github.com/DomBennett/treeman/wiki/calc-methods)
 
 ### Style and development
 * [Naming convention](https://github.com/DomBennett/treeman/wiki/Naming-convention)
-* [Tests](https://github.com/DomBennett/treeman/wiki/Naming-convention)
-
-
+* [Testing](https://github.com/DomBennett/treeman/wiki/Testing)
