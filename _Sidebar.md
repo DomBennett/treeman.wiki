@@ -1,3 +1,5 @@
+# [Home](https://github.com/DomBennett/treeman/wiki)
+
 ## Quick guides
 * [Check key tree stats](https://github.com/DomBennett/treeman/wiki/Tree-stats)
 * [Reading and writing](https://github.com/DomBennett/treeman/wiki/Reading-and-writing)
@@ -11,6 +13,17 @@
 * [Simulating](https://github.com/DomBennett/treeman/wiki/Simulating)
 * [Phylogenetic turnover](https://github.com/DomBennett/treeman/wiki/Phylogenetic-turnover)
 
-## Methods
-### [get methods](https://github.com/DomBennett/treeman/wiki/get-methods)
-* [get_Children](https://github.com/DomBennett/treeman/wiki/get-children)
+### Classes
+* [Node](https://github.com/DomBennett/treeman/wiki/Node-class)
+* [TreeMan](https://github.com/DomBennett/treeman/wiki/TreeMan-class)
+* [TreeMen](https://github.com/DomBennett/treeman/wiki/TreeMen-class)
+
+### Methods
+* [get methods](https://github.com/DomBennett/treeman/wiki/get-methods)
+* [set methods](https://github.com/DomBennett/treeman/wiki/set-methods)
+* [manip methods](https://github.com/DomBennett/treeman/wiki/manip-methods)
+* [calc methods](https://github.com/DomBennett/treeman/wiki/calc-methods)
+
+### Style and development
+* [Naming convention](https://github.com/DomBennett/treeman/wiki/Naming-convention)
+* [Testing](https://github.com/DomBennett/treeman/wiki/Testing)
