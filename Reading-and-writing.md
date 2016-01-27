@@ -1,4 +1,4 @@
-To get trees into `treeman` you'll need to first save it in (Newick format)["https://en.wikipedia.org/wiki/Newick_format"] -- which is the most common text version of a tree. To read in a tree, use the `readTree()`.
+To get trees into `treeman` you'll need to first save it in [Newick format]("https://en.wikipedia.org/wiki/Newick_format") -- which is the most common text version of a tree. To read in a tree, use the `readTree()`.
 
 ```{R}
 library(treeman)
@@ -14,3 +14,5 @@ print(tree)
 ```
 
 `treeman` allows trees to be unrooted/rooted, polytomous/bifurcating, with branch lengths/without branch lengths.
+
+If converting between different R tree classes, I'd recommend converting it via a Newick string.
