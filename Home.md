@@ -1,29 +1,15 @@
-## Intuitive and efficient tree manipulation
+# treeman
 
-### Quick guides
-* [Check key tree stats](https://github.com/DomBennett/treeman/wiki/Tree-stats)
-* [Reading and writing](https://github.com/DomBennett/treeman/wiki/Reading-and-writing)
-* [Getting](https://github.com/DomBennett/treeman/wiki/Getting)
-* [Setting](https://github.com/DomBennett/treeman/wiki/Setting)
-* [Manipulating](https://github.com/DomBennett/treeman/wiki/Manipulating)
-* [Calculating](https://github.com/DomBennett/treeman/wiki/Calculating)
+> An R package for manipulating phylogentic trees using an intuitive S4 class structure.
 
-### Example cases
-* [Pinning tips](https://github.com/DomBennett/treeman/wiki/Pinning-tips)
-* [Simulating](https://github.com/DomBennett/treeman/wiki/Simulating)
-* [Phylogenetic turnover](https://github.com/DomBennett/treeman/wiki/Phylogenetic-turnover)
+**Installation**
 
-### Classes
-* [Node](https://github.com/DomBennett/treeman/wiki/Node-class)
-* [TreeMan](https://github.com/DomBennett/treeman/wiki/TreeMan-class)
-* [TreeMen](https://github.com/DomBennett/treeman/wiki/TreeMen-class)
+Currently not available on CRAN, only the development copy can be installed. To install use the install from GitHub function of the `devtools` library.
 
-### Methods
-* [get methods](https://github.com/DomBennett/treeman/wiki/get-methods)
-* [set methods](https://github.com/DomBennett/treeman/wiki/set-methods)
-* [manip methods](https://github.com/DomBennett/treeman/wiki/manip-methods)
-* [calc methods](https://github.com/DomBennett/treeman/wiki/calc-methods)
+```{R}
+# install development copy
+library(devtools)
+install_github('dombennett/treeman')
+```
 
-### Style and development
-* [Naming convention](https://github.com/DomBennett/treeman/wiki/Naming-convention)
-* [Testing](https://github.com/DomBennett/treeman/wiki/Testing)
+To get to know the `TreeMan` class check out the quick guides, in particular the guide on [key stats](https://github.com/DomBennett/treeman/wiki/Tree-stats).
