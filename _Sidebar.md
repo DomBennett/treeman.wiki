@@ -25,5 +25,6 @@
 * [calc methods](https://github.com/DomBennett/treeman/wiki/calc-methods)
 
 ### Style and development
+* [Contributing](https://github.com/DomBennett/treeman/wiki/Contributing)
 * [Naming convention](https://github.com/DomBennett/treeman/wiki/Naming-convention)
 * [Testing](https://github.com/DomBennett/treeman/wiki/Testing)
