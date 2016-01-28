@@ -5,9 +5,7 @@ getNodeSlot(tree, name, id)
 getNodesSlot(tree, name, ids)
 ```
 
-Extract node data slot from a node in the tree. `getNodeSlot()` is faster than `tree[[id]][slot_name]`. `getNodesSlot()` works across all named slots in a tree's nodes, returns either vector or list.
-
-*Example*
+Extract node data slot from a node in the tree. `getNodeSlot()` is faster than `tree[[id]][slot_name]`. `getNodesSlot()` works across all named slots in a tree's nodes, returns either vector or list. For example, it can be used to get all the spans of a tree into a list.
 
 ```{R}
 library(treeman)
