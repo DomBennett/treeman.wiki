@@ -1,15 +1,20 @@
 ### get_Slot
 
-**Usage**
-
 ```{R}
-getNodeSlot(tree, name, ids)
+getNodeSlot(tree, name, id)
 getNodesSlot(tree, name, ids)
 ```
 
-**Description**
-
 Extract node data slot from a node in the tree. `getNodeSlot()` is faster than `tree[[id]][slot_name]`. `getNodesSlot()` works across all named slots in a tree's nodes, returns either vector or list.
+
+*Example*
+
+```{R}
+library(treeman)
+tree <- randTree(10)
+# get all spans of a tree
+spns <- getNodesSlot(tree, name="span", ids=tree["all"])
+```
 
 ### get_Children
 
