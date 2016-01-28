@@ -1,4 +1,4 @@
-`treeman` has a set of methods called get methods that are designed to efficiently extract elements of a phylogenetic tree. All the methods have `get` as a prefix, they always take a `tree` as their first argument and `id` or `ids` as their second.
+`treeman` has a set of methods called get methods that are designed to efficiently extract elements of a phylogenetic tree. All the methods have `get` as a prefix, they always take a `tree` as their first argument and require `id` or `ids` as additional arguments.
 
 ```{R}
 library(treeman)
