@@ -7,6 +7,7 @@
 * [Setting](https://github.com/DomBennett/treeman/wiki/Setting)
 * [Manipulating](https://github.com/DomBennett/treeman/wiki/Manipulating)
 * [Calculating](https://github.com/DomBennett/treeman/wiki/Calculating)
+* [Running in parallel](https://github.com/DomBennett/treeman/wiki/Running-in-parallel)
 
 ## Example cases
 * [Pinning tips](https://github.com/DomBennett/treeman/wiki/Pinning-tips)
