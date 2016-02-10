@@ -8,7 +8,7 @@ n <- detectCores()
 # set-up
 registerDoMC(cores=n)
 # load large tree
-load("mammals")
+data("mammals")
 # run w/o parallelisation
 lineages <- getNodesLineage(tree, ids=tree["tips"])
 # run w/ parallelisation
