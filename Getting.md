@@ -12,7 +12,7 @@ The majority of get methods return data per node or nodes, and use the getNode_ 
 ```{R}
 # note the loss of the s
 n2_chldrn <- getNodeChildren(tree, id="n2")  # returns a vector
-nd_chldrn <- getNodeChildren(tree, id=tree["nodes"])  # returns a list of vectors
+nd_chldrn <- getNodesChildren(tree, id=tree["nodes"])  # returns a list of vectors
 ```
 
 It is recommened you use the get methods for extracting tree large amounts of information iteratively rather than `[]` or `[[]]`, as the get methods have been designed to be fast, whereas the indexing methods have been designed to be user-friendly. For a full list of current get methods see the [get-methods-page](https://github.com/DomBennett/treeman/wiki/get-methods).
