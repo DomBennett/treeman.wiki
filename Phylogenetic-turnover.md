@@ -1,0 +1,5 @@
+In this case example, we're interested in understanding how biodiversity changes between ecological communities. Specifically how phylogenetic diversity changes. Previously, most who try to understand this question only look at total branch length. However, branch identifity is also important. The `TreeMan` object is ideally sited for determing which spans are present and absent between communities. It can be calculated using the `calcOvrlp()` function. Here we demonstrate how two communities that both share similar levels of phylogenetic diversity, show significant phylogenetic turnover -- a metric that would be difficult to calculate with alternative phylogenetic objects.
+
+The script can be found [here](https://github.com/DomBennett/treeman/blob/master/other/3_turnover.R).
+
+(Plots are coming soon!)
