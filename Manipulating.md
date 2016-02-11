@@ -16,4 +16,4 @@ gibbons <- addTip(gibbons, id=id, sister=sister, end=end, start=start)
 print(gibbons[['Hylobates_siki']])
 ```
 
-For a full list of current get methods see the [manip-methods page](https://github.com/DomBennett/treeman/wiki/manip-methods).
+For a full list of current manipulation methods see the [manip-methods page](https://github.com/DomBennett/treeman/wiki/manip-methods).
