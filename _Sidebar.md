@@ -14,6 +14,12 @@
 * [Simulating](https://github.com/DomBennett/treeman/wiki/Simulating)
 * [Phylogenetic turnover](https://github.com/DomBennett/treeman/wiki/Phylogenetic-turnover)
 
+## Example datasets
+* [Mammalian supertree](https://github.com/DomBennett/treeman/wiki/mammalian-supertree)
+* [Avian supertree](https://github.com/DomBennett/treeman/wiki/avian-supertree)
+* [Trachaeophytic supertree](https://github.com/DomBennett/treeman/wiki/trachaophytic-supertree)
+* [Dinosaurian supertree](https://github.com/DomBennett/treeman/wiki/dinosaurian-supertree)
+
 ## Classes
 * [Node](https://github.com/DomBennett/treeman/wiki/Node-class)
 * [TreeMan](https://github.com/DomBennett/treeman/wiki/TreeMan-class)
