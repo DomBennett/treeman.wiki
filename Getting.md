@@ -7,7 +7,7 @@ tree <- randTree(10)
 prnt <- getPrnt(tree, ids=c("t1", "t2"))
 ```
 
-The majority of get methods return data per node or nodes, and use the getNode_ or getNodes_ naming convention.
+The majority of get methods return data per node or nodes, and use a getNd* or getNds* naming convention.
 
 ```{R}
 # note the loss of the s
