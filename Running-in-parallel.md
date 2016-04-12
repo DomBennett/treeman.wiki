@@ -4,7 +4,6 @@
 # Libraries
 library(treeman)
 library(doMC)
-library(foreach)
 # find out how many cores you have
 n <- detectCores()
 # set-up
@@ -12,9 +11,9 @@ registerDoMC(cores=n)
 # load large tree
 data("mammals")
 # run w/o parallelisation
-lineages <- getNodesLineage(tree, ids=tree["tips"])
+lineages <- getNodesLineage(mammals, ids=mammals["tips"])
 # run w/ parallelisation
-lineages <- getNodesLineage(tree, ids=tree["tips"], .parallel=TRUE)
+lineages <- getNodesLineage(mammals, ids=mammals["tips"], .parallel=TRUE)
 ```
 
 And this should work for Windows:
@@ -27,7 +26,7 @@ registerDoSNOW(makeCluster(2, type="SOCK"))
 # load large tree
 data("mammals")
 # run w/o parallelisation
-lineages <- getNodesLineage(tree, ids=tree["tips"])
+lineages <- getNodesLineage(mammals, ids=mammals["tips"])
 # run w/ parallelisation
-lineages <- getNodesLineage(tree, ids=tree["tips"], .parallel=TRUE)
+lineages <- getNodesLineage(mammals, ids=mammals["tips"], .parallel=TRUE)
 ```
