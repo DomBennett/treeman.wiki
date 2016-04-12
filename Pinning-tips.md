@@ -14,7 +14,7 @@ The first step is to take our missing names (which in this case is all names lis
 
 **Steps and code**
 
-1. Load the library and retrieve the tree and taxonomically resolved missing names.
+Load the library and retrieve the tree and taxonomically resolved missing names.
 
 ```R
 library(treeman)
@@ -22,7 +22,7 @@ data(mammals)  # loads for mammlian supertree, 'mammals'
 load(url("https://github.com/DomBennett/treeman/raw/master/other/1_pinning.RData"))  # loads resolved names, 'rslvd_mammals'
 ```
 
-2. Select 100 names at random; convert the lineages into a list; add _ where there are spaces to avoid naming issues; and create a vector of 0s because all the new tips will end in the present (extinct tips will have postive values).
+Select 100 names at random; convert the lineages into a list; add _ where there are spaces to avoid naming issues; and create a vector of 0s because all the new tips will end in the present (extinct tips will have postive values).
 
 ```R
 rnds <- sample(1:nrow(rslvd_mammals), 100)
@@ -32,7 +32,7 @@ tids <- gsub("\\s+", "_", rslvd_mammals$search_name)  # always replace spaces wi
 ends <- rep(0, length(tids))  # all tips end in the present
 ```
 
-3. Use `pinTips()`!
+Use `pinTips()`!
 
 ```R
 pinned_tree <- pinTips(tree=mammals, lngs=lngs, tids=tids, ends=ends)
