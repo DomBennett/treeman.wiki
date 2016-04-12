@@ -40,5 +40,5 @@ p_added <- sum(tids %in% pinned_tree['tips'])
 cat('[', p_added, '%] of n pinned to mammals', sep='')
 ```
 
-For the full working script click [here](https://github.com/DomBennett/treeman/blob/master/other/1_pinning.R).
+For the full working script that also plots the resulting tree with MoreTreeTools, click [here](https://github.com/DomBennett/treeman/blob/master/other/1_pinning.R).
 
