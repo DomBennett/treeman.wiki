@@ -4,15 +4,15 @@
 library(treeman)
 tree <- randTree(10)
 # return the shared unique parent ID of a list of ids
-prnt <- getParent(tree, ids=c("t1", "t2"))
+prnt <- getPrnt(tree, ids=c("t1", "t2"))
 ```
 
 The majority of get methods return data per node or nodes, and use the getNode_ or getNodes_ naming convention.
 
 ```{R}
 # note the loss of the s
-n2_chldrn <- getNodeChildren(tree, id="n2")  # returns a vector
-nd_chldrn <- getNodesChildren(tree, id=tree["nodes"])  # returns a list of vectors
+n2_chldrn <- getNdKids(tree, id="n2")  # returns a vector
+nd_chldrn <- getNdsKids(tree, id=tree["nodes"])  # returns a list of vectors
 ```
 
 It is recommened you use the get methods for extracting tree large amounts of information iteratively rather than `[]` or `[[]]`, as the get methods have been designed to be fast, whereas the indexing methods have been designed to be user-friendly. For a full list of current get methods see the [get-methods-page](https://github.com/DomBennett/treeman/wiki/get-methods).
