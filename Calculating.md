@@ -1,4 +1,4 @@
-Any statitics that can be calculated from a tree is performed using `treeman`'s `calc` methods. These methods are all prefixed with calc_ and can often be parallelized. Example calc methods include calculating the distances between trees, calculating the distance matrix between nodes and tips, calculating evolutionary distinctness.
+Any statitics that can be calculated from a tree is performed using `treeman`'s `calc` methods. These methods are all prefixed with calc* and can often be parallelized. Example calc methods include calculating the distances between trees, calculating the distance matrix between nodes and tips, calculating evolutionary distinctness.
 
 ```{R}
 # two random trees
