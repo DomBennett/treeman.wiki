@@ -11,9 +11,9 @@ registerDoMC(cores=n)
 # load large tree
 data("mammals")
 # run w/o parallelisation
-lineages <- getNodesLineage(mammals, ids=mammals["tips"])
+lineages <- getNdsLineage(mammals, ids=mammals["tips"])
 # run w/ parallelisation
-lineages <- getNodesLineage(mammals, ids=mammals["tips"], .parallel=TRUE)
+lineages <- getNdsLineage(mammals, ids=mammals["tips"], .parallel=TRUE)
 ```
 
 And this should work for Windows:
@@ -26,7 +26,7 @@ registerDoSNOW(makeCluster(2, type="SOCK"))
 # load large tree
 data("mammals")
 # run w/o parallelisation
-lineages <- getNodesLineage(mammals, ids=mammals["tips"])
+lineages <- getNdsLineage(mammals, ids=mammals["tips"])
 # run w/ parallelisation
-lineages <- getNodesLineage(mammals, ids=mammals["tips"], .parallel=TRUE)
+lineages <- getNdsLineage(mammals, ids=mammals["tips"], .parallel=TRUE)
 ```
