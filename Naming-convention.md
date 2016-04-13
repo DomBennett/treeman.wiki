@@ -16,7 +16,7 @@
 * First letter lower case
 * *Examples*: `getNdAge`, `getNdKids`
 
-**Additional nodes**
+**Additional notes**
 
-* For large words or words that are inambiguous internal vowels are dropped, e.g. node --> nd.
-* Always use the smallest word possible for a given meaning, e.g. children --> kid
+* For large words or words that are inambiguous internal vowels are dropped, e.g. *node* --> *nd*.
+* Always use the smallest word possible for a given meaning, e.g. *children* --> *kid*
