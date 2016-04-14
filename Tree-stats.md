@@ -18,10 +18,10 @@ Now we have a tree, we can then use it to access any information we want.
 
 ```{R}
 tree['tips']  # return all tips IDs
-tree['nodes']  # return all internal node IDs
+tree['nds']  # return all internal node IDs
 tree['all']  # return boths tips and nodes
 tree['ntips']  # count all tips
-tree['nnodes']  # count all internal nodes
+tree['nnds']  # count all internal nodes
 tree['root']  # identify root node
 tree['pd']  # return phylogenetic diversity
 tree['age']  # return age of tree
