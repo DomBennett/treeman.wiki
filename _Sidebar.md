@@ -16,7 +16,7 @@
 ## Advanced
 * [Running in parallel](https://github.com/DomBennett/treeman/wiki/Running-in-parallel)
 * [Node matrix](https://github.com/DomBennett/treeman/wiki/Node-matrix)
-* [.trmn]()
+* [.trmn](https://github.com/DomBennett/treeman/wiki/trmn-format)
 
 ## Example datasets
 * [Mammalian supertree](https://github.com/DomBennett/treeman/wiki/mammal-tree)
