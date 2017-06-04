@@ -1,6 +1,6 @@
 # [Home](https://github.com/DomBennett/treeman/wiki)
 
-## Quick intro
+## Quick guides
 * [Check key tree stats](https://github.com/DomBennett/treeman/wiki/Tree-stats)
 * [Reading and writing](https://github.com/DomBennett/treeman/wiki/Reading-and-writing)
 * [Getting](https://github.com/DomBennett/treeman/wiki/Getting)
