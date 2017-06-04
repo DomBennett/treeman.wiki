@@ -1,0 +1,15 @@
+This is example tree used for testing functions. It is based on the tree after Bininda-Emonds et al. 2007. It has been taxonomically informed using the `searchTxnyms()` function and the NCBI taxonomic database (Federhen, 2012). (See the original code for formatting the tree)[https://github.com/DomBennett/treeman/blob/master/other/generate_tree_data.R].
+
+**Example code**
+
+```r
+library(treeman)
+data(mammals)
+summary(mammals)
+mammals[['Homo_sapiens']]
+```
+
+
+**Reference**
+Bininda-Emonds et al. 2007. The Delayed Rise of Present-Day Mammals. Nature, 446(7135): 507-512
+Federgen, 2012. The NCBI Taxonomy database. Nucleic Acids Research, 40(Database issue):D136-43. doi: 10.1093/nar/gkr1178.
