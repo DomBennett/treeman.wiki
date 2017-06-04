@@ -44,3 +44,10 @@ In the example above, n1 is the root because its row is full of 1s -- meaning al
 **Bigmemory**
 
 Due to the potential large size of a node matrix (e.g. the mammalian node matrix is 6618x6618), treeman uses the [`bigmemory` package](https://cran.r-project.org/web/packages/bigmemory/index.html) to limit memory usage. Matrices generated with the bigmemory package (bigmatrices) are not held in the R environment. Instead, a bigmatrix is held as a C object and an R object acts as a pointer to it.
+
+```
+> tree@ndmtrx
+An object of class "big.matrix"
+Slot "address":
+<pointer: 0x73f16b0>
+```
