@@ -11,5 +11,7 @@ mammals[['Homo_sapiens']]
 
 
 **Reference**
+
 Bininda-Emonds et al. 2007. The Delayed Rise of Present-Day Mammals. Nature, 446(7135): 507-512
-Federgen, 2012. The NCBI Taxonomy database. Nucleic Acids Research, 40(Database issue):D136-43. doi: 10.1093/nar/gkr1178.
+
+Federhen, 2012. The NCBI Taxonomy database. Nucleic Acids Research, 40(Database issue):D136-43. doi: 10.1093/nar/gkr1178.
