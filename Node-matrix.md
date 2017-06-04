@@ -1,3 +1,5 @@
+> Warning: Re-loading trees with node matrices into R, such as through RStudio, can cause fatal errors.
+
 Although the `TreeMan` object is based around a node list, it is also possible to create a node matrix. When generated a node matrix can provided substantial speed-ups for certain computational tasks, particularly getting tasks. [_Generating a node matrix can lead to 2-3 times speed up for common get functions for the mammal tree_](). The node matrix, however, can take time to generate and takes up a lot of memory.
 
 ```r
