@@ -26,4 +26,4 @@ The `treeman` package contains a `TreeMan` class that encodes a phylogenetic tre
 
 Manipulating trees with `treeman` is designed to be as intuitive as possible in R. Generally it's faster with the `TreeMan` class than with others, such as the more common `phylo` class because adding a new tip or removing is computationally similar to adding or removing an element in a list. Above, shows the amount of time it takes to add 10 new tips to a tree of different sizes -- generated with this [script](https://github.com/DomBennett/treeman/blob/master/other/compare.R)
 
-To get to know the `TreeMan` class check out the [quick guides](https://github.com/DomBennett/treeman/wiki/Tree-stats).
+**To get to know the `TreeMan` class check out the [quick guides](https://github.com/DomBennett/treeman/wiki/Tree-stats).**
