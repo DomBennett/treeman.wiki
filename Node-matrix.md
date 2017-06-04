@@ -51,3 +51,25 @@ An object of class "big.matrix"
 Slot "address":
 <pointer: 0x73f16b0>
 ```
+
+**Saving node matrices**
+
+A node matrix CANNOT be saved with `writeTree()` or `writeTrmn()`. It also CANNOT be saved using `save()`. In fact, loading a tree with a node matrix using the `load()` will cause a fatal error in R. Generally, it is advised to remove a node matrix from a tree before saving and re-generated the matrix upon re-loading the tree into R. Otherwise, there is the specific functions `saveTreeMan()` and `loadTreeMan()` which will save/load the node matrix as a special file next to the R Data file.
+
+```r
+tree <- randTree(100, wndmtrx=TRUE)
+saveTreeMan(tree, file='test.RData')
+rm(tree)
+tree <- loadTreeMan(file='test.RData')
+file.remove('test.RData', 'testRData_ndmtrx')
+```
+
+A user can also directly access and save the node matrix using bigmemory functions. It is advised to read up on bigmemory before doing this.
+
+```r
+tree@ndmtrx <- bigmemory::read.big.matrix(filename=ndmtrx_file,
+                                              type='integer', shared=FALSE)
+```
+
+
+
