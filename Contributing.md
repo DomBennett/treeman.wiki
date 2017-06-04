@@ -7,3 +7,5 @@ Areas where I think additional development is necessary are:
 * working with more metadata types, e.g. bootstrap/Bayesain support values
 * working with phylogenetic trees in scientific fields that I'm not too experienced in, e.g. biomolecular studies, gene trees
 * developing new calc methods to widen treeman's appeal
+
+All functions and classes are tested using the [testthat R package](https://github.com/hadley/testthat). All tests are self-contained and can be found in [/tests/testthat](https://github.com/DomBennett/treeman/tree/master/tests/testthat).
