@@ -72,7 +72,7 @@ A user can also directly access and save the node matrix using bigmemory functio
 
 ```r
 tree@ndmtrx <- bigmemory::read.big.matrix(filename=ndmtrx_file,
-                                              type='integer', shared=FALSE)
+                                          type='integer', shared=FALSE)
 ```
 
 
