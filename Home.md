@@ -2,6 +2,8 @@
 
 > An R package for manipulating phylogentic trees using an efficient and intuitive S4 class
 
+**_Version 1.1 soon to be released!_**
+
 **Installation**
 
 Version 1.0 is currently available on CRAN. Version 1.1 is soon to be uploaded to CRAN but can be installed from GitHub using the `devtools` library.
