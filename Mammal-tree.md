@@ -7,11 +7,12 @@ library(treeman)
 data(mammals)
 summary(mammals)
 mammals[['Homo_sapiens']]
+?mammals
 ```
 
 
 **Reference**
 
-Bininda-Emonds et al. 2007. The Delayed Rise of Present-Day Mammals. Nature, 446(7135): 507-512
+Bininda-Emonds et al. 2007. The Delayed Rise of Present-Day Mammals. _Nature_, 446(7135): 507-512
 
-Federhen, 2012. The NCBI Taxonomy database. Nucleic Acids Research, 40(Database issue):D136-43. doi: 10.1093/nar/gkr1178.
+Federhen, 2012. The NCBI Taxonomy database. _Nucleic Acids Research_, 40(Database issue):D136-43. doi: 10.1093/nar/gkr1178.
