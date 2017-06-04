@@ -28,3 +28,5 @@ tree <- as(tree, 'phylo')
 # and back to TreeMan
 tree <- as(tree, 'TreeMan')
 ```
+
+**Next page: [Getting](https://github.com/DomBennett/treeman/wiki/Getting)**
