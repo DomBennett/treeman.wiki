@@ -1,6 +1,6 @@
 The `TreeMan` object comprises a list containing all the nodes in a tree. It also has additional key statistics or data slots that can be accessed using `[]` or `[[]]` and the character string of whatever you want: tips, nodes, phylogenetic diversity etc. To get an idea of how this works, we can generate a small tree using the `randTree()` function.
 
-```{R}
+```r
 library(treeman)
 # Generate random tree
 tree <- randTree(10)
@@ -10,7 +10,7 @@ summary(tree)
 
 Now we have a tree, we can then use it to access a range of different information.
 
-```{R}
+```r
 tree['tips']  # return all tips IDs
 tree['nds']  # return all internal node IDs
 tree['all']  # return boths tips and nodes
@@ -23,14 +23,14 @@ tree['ply']  # is polytomous?
 
 We can also use it to investigate nodes individually using the `[[]]`. To do this, however, we need to know the ID of the node we're interested in.
 
-```{R}
+```r
 node <- tree[['n2']]
 (node)
 ```
 
 The returned `Node` object also has a similar functionality to the tree; we can access information again using `[]`.
 
-```{R}
+```r
 node['age']
 # see all available slots
 slotNames(node)
@@ -38,7 +38,7 @@ slotNames(node)
 
 These sets of methods make navigating the tree quite easy, particularly for a taxonomically 'informed' tree like the mammalian supertree that comes with the package. This example tree demonstrates how `txnyms` or taxonyms can be added to nodes in a tree to give the tree a taxonomic backbone. This is useful for exploring the tree but also enables makes the extraction from a tree of a particular clade easier (see `getSubtree()`) or it can be used as a basis to add new tips (see `pinTips()`).
 
-```{R}
+```r
 # get mammal supertree
 data(mammals)
 # print basic info
@@ -59,7 +59,7 @@ summary(apes)
 
 If you ever forget what information an object contains, remember you can always use `str()` to find out.
 
-```{R}
+```r
 str(tree)
 str(node)
 ```
@@ -67,7 +67,7 @@ str(node)
 When using the `[` or `[[` treeman tries to be forgiving. It will suggest what you might be looking for.
 
 
-```{R}
+```r
 mammals[['Hmo_sapiens']]
 mammals['Homo_sapiens']
 ```
