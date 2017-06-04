@@ -1,20 +1,14 @@
-The `TreeMan` object comprises a list containing all the nodes in a tree. It also has additional key statistics or data slots that can be accessed using `[]` and the character string of whatever you want: tips, nodes, phylogenetic diversity etc. To get an idea of how this works, we can generate a small tree using the `randTree()` function.
+The `TreeMan` object comprises a list containing all the nodes in a tree. It also has additional key statistics or data slots that can be accessed using `[]` or `[[]]` and the character string of whatever you want: tips, nodes, phylogenetic diversity etc. To get an idea of how this works, we can generate a small tree using the `randTree()` function.
 
 ```{R}
 library(treeman)
 # Generate random tree
 tree <- randTree(10)
-# Print to get basic stats
-print(tree)
+# Use summary to get basic stats
+summary(tree)
 ```
 
-To get an idea of what we're handling we can take a peak at the tree using the `viz()` method which will plot a crude representation of the tree with all nodes indicated.
-
-```{R}
-viz(tree)
-```
-
-Now we have a tree, we can then use it to access any information we want.
+Now we have a tree, we can then use it to access a range of different information.
 
 ```{R}
 tree['tips']  # return all tips IDs
@@ -24,43 +18,43 @@ tree['ntips']  # count all tips
 tree['nnds']  # count all internal nodes
 tree['root']  # identify root node
 tree['pd']  # return phylogenetic diversity
-tree['age']  # return age of tree
-tree['ultr']  # is ultrametric?
 tree['ply']  # is polytomous?
-tree['ext']  # return all extant tip IDs
-tree['exc']  # return all extinct tip IDs
 ```
 
-We can also use it to investigate nodes inidividually using the `[[]]`. To do this, however, we need to know the ID of the node we're interested in.
+We can also use it to investigate nodes individually using the `[[]]`. To do this, however, we need to know the ID of the node we're interested in.
 
 ```{R}
 node <- tree[['n2']]
-print(node)
+(node)
 ```
 
-The returned `Node` also has a similar functionality to the tree; we can access information again using `[]`.
+The returned `Node` object also has a similar functionality to the tree; we can access information again using `[]`.
 
 ```{R}
-node['age']  # .... nchildren, pd, etc.
+node['age']
+# see all available slots
+slotNames(node)
 ```
 
-These sets of methods make navigating the tree quite easy, particularly for a taxonomically 'informed' tree like the mammalian supertree that comes with the package. This example tree demonstrates how `txnyms` or taxonyms can be added to nodes in a tree to give the tree a taxonomic backbone. This is useful for exploring the tree but also enables means extracting a tree of a particular clade is easier or it can be used as a basis to add new tips.
+These sets of methods make navigating the tree quite easy, particularly for a taxonomically 'informed' tree like the mammalian supertree that comes with the package. This example tree demonstrates how `txnyms` or taxonyms can be added to nodes in a tree to give the tree a taxonomic backbone. This is useful for exploring the tree but also enables makes the extraction from a tree of a particular clade easier (see `getSubtree()`) or it can be used as a basis to add new tips (see `pinTips()`).
 
 ```{R}
 # get mammal supertree
 data(mammals)
 # print basic info
-print(mammals)
+summary(mammals)
 # look up H. sapiens
 mammals[['Homo_sapiens']]
 # look-up the prid, i.e. the parent node
-mammals[['n816']]
-mammals[['n815']]
+mammals[['n2939']]
+mammals[['n2940']]
+mammals[['n2942']]
+mammals[['n2961']]
 # ... look up the tree to find all apes (Hominoidea)
-mammals[['n813']]
+mammals[['n2962']]
 # and extract an ape tree
-apes <- getSubtree(mamamls, id='n813')
-print(apes)
+apes <- getSubtree(mammals, id='n2962')
+summary(apes)
 ```
 
 If you ever forget what information an object contains, remember you can always use `str()` to find out.
@@ -68,4 +62,12 @@ If you ever forget what information an object contains, remember you can always 
 ```{R}
 str(tree)
 str(node)
+```
+
+When using the `[` or `[[` treeman tries to be forgiving. It will suggest what you might be looking for.
+
+
+```{R}
+mammals[['Hmo_sapiens']]
+mammals['Homo_sapiens']
 ```
