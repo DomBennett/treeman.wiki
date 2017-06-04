@@ -1,4 +1,4 @@
-This is example tree used for testing functions. It is based on the tree after Bininda-Emonds et al. 2007. It has been taxonomically informed using the `searchTxnyms()` function and the NCBI taxonomic database (Federhen, 2012). [See the original code for formatting the tree)(https://github.com/DomBennett/treeman/blob/master/other/generate_tree_data.R).
+This is example tree used for testing functions. It is based on the tree after Bininda-Emonds et al. 2007. It has been taxonomically informed using the `searchTxnyms()` function and the NCBI taxonomic database (Federhen, 2012). [See the original code for formatting the tree](https://github.com/DomBennett/treeman/blob/master/other/generate_tree_data.R).
 
 **Example code**
 
