@@ -15,6 +15,8 @@ ndmtrx <- mammals2@ndmtrx[1:mammals@nall,
 object.size(ndmtrx)
 ```
 
+Node matrices are added to trees using either the `addNdmtrx()` function or specifying TRUE with the `wndmtrx` argument for a variety of functions.
+
 **How the node matrix works**
 
 The node matrix is a matrix of 0s and 1s of total number of nodes by total number of nodes. Rows indicate post-nodes and columns indicate pre-nodes. Calculating things like, the number of descending tips from a node is easier with the node matrix. It simply requires counting the number of 1s in the node's row that are tips. Achieving the same function with a node list would require looping.
@@ -39,4 +41,6 @@ t4  0  0  0  0  0  0  0
 
 In the example above, n1 is the root because its row is full of 1s -- meaning all nodes descend from it. By convention root nodes are pre-nodes to themselves. We can see that n2 has just two descending tips: t3 and t4.
 
+**Bigmemory**
 
+Due to the potential large size of a node matrix (e.g. the mammalian node matrix is 6618x6618), treeman uses the [`bigmemory` package](https://cran.r-project.org/web/packages/bigmemory/index.html) to limit memory usage. Matrices generated with the bigmemory package (bigmatrices) are not held in the R environment. Instead, a bigmatrix is held as a C object and an R object acts as a pointer to it.
