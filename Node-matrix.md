@@ -54,6 +54,8 @@ Slot "address":
 <pointer: 0x73f16b0>
 ```
 
+For finer control over the bigmatrix, use the `addNdmtrx()` with the arguments as described in the bigmemory `as.big.matrix()` documentation. This would allow a user to make node matrices shared or use file-backing for very large trees where RAM is limited. See the [bigmemory documentation](https://cran.rstudio.com/web/packages/bigmemory/bigmemory.pdf).
+
 **Saving node matrices**
 
 A node matrix CANNOT be saved with `writeTree()` or `writeTrmn()`. It also CANNOT be saved using `save()`. In fact, loading a tree with a node matrix using the `load()` will cause a fatal error in R. Generally, it is advised to remove a node matrix from a tree before saving and re-generated the matrix upon re-loading the tree into R. Otherwise, there is the specific functions `saveTreeMan()` and `loadTreeMan()` which will save/load the node matrix as a special file next to the R Data file.
