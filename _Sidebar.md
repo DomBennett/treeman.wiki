@@ -1,18 +1,20 @@
 # [Home](https://github.com/DomBennett/treeman/wiki)
 
-## Quick guides
+## Quick intro
 * [Check key tree stats](https://github.com/DomBennett/treeman/wiki/Tree-stats)
 * [Reading and writing](https://github.com/DomBennett/treeman/wiki/Reading-and-writing)
 * [Getting](https://github.com/DomBennett/treeman/wiki/Getting)
 * [Setting](https://github.com/DomBennett/treeman/wiki/Setting)
 * [Manipulating](https://github.com/DomBennett/treeman/wiki/Manipulating)
 * [Calculating](https://github.com/DomBennett/treeman/wiki/Calculating)
-* [Running in parallel](https://github.com/DomBennett/treeman/wiki/Running-in-parallel)
 
 ## Example cases
 * [Pinning tips](https://github.com/DomBennett/treeman/wiki/Pinning-tips)
 * [Simulating](https://github.com/DomBennett/treeman/wiki/Simulating)
 * [Phylogenetic turnover](https://github.com/DomBennett/treeman/wiki/Phylogenetic-turnover)
+
+## Advanced
+* [Running in parallel](https://github.com/DomBennett/treeman/wiki/Running-in-parallel)
 
 ## Example datasets
 * [Mammalian supertree](https://github.com/DomBennett/treeman/wiki/mammalian-supertree)
