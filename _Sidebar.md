@@ -19,9 +19,9 @@
 * [.trmn]()
 
 ## Example datasets
-* [Mammalian supertree](https://github.com/DomBennett/treeman/wiki/mammalian-supertree)
-* [Avian supertree](https://github.com/DomBennett/treeman/wiki/avian-supertree)
-* [Plant supertree](https://github.com/DomBennett/treeman/wiki/plant-supertree)
+* [Mammalian supertree](https://github.com/DomBennett/treeman/wiki/mammal-tree)
+* [Avian supertree](https://github.com/DomBennett/treeman/wiki/bird-tree)
+* [Plant supertree](https://github.com/DomBennett/treeman/wiki/plant-tree)
 
 ## Classes
 * [Node](https://github.com/DomBennett/treeman/wiki/Node-class)
