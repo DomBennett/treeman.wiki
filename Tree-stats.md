@@ -71,3 +71,5 @@ When using the `[` or `[[` treeman tries to be forgiving. It will suggest what y
 mammals[['Hmo_sapiens']]
 mammals['Homo_sapiens']
 ```
+
+**Next page: [Reading and writing](https://github.com/DomBennett/treeman/wiki/Reading-and-writing)**
