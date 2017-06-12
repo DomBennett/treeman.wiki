@@ -50,5 +50,7 @@ pinned_tree <- pinTips(tree=mammals, lngs=lngs, tids=tids,
 pinned_tree <- updateSlts(pinned_tree)
 ```
 
+![Pinned tree](https://raw.githubusercontent.com/DomBennett/treeman/master/other/pinning.png)
+
 For the full working script that also plots the resulting tree with APE, click [here](https://github.com/DomBennett/treeman/blob/master/other/1_pinning.R).
 
