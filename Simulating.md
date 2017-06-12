@@ -75,5 +75,6 @@ plot(as(tree, 'phylo'), show.tip.label=FALSE, main='Fossil record')
 plot(as(extnt_tree, 'phylo'), main='Reconstructed')
 ```
 
+![Simulated tree](https://raw.githubusercontent.com/DomBennett/treeman/master/other/simulation.png)
 
 A full script of this process can be found [here](https://github.com/DomBennett/treeman/blob/master/other/2_simulation.R). 
