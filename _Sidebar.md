@@ -29,7 +29,7 @@
 * [TreeMan](https://github.com/DomBennett/treeman/wiki/TreeMan-class)
 * [TreeMen](https://github.com/DomBennett/treeman/wiki/TreeMen-class)
 
-## List of methods
+## Lists of methods
 * [get methods](https://github.com/DomBennett/treeman/wiki/get-methods)
 * [set methods](https://github.com/DomBennett/treeman/wiki/set-methods)
 * [manip methods](https://github.com/DomBennett/treeman/wiki/manip-methods)
