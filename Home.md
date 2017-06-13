@@ -6,9 +6,15 @@
 
 **Installation**
 
-Version 1.0 is currently available on CRAN. Version 1.1 is soon to be uploaded to CRAN but can be installed from GitHub using the `devtools` library.
+Version 1.0 is currently available on CRAN -- [read current manual](https://cran.r-project.org/web/packages/treeman/treeman.pdf).
 
-```{R}
+```r
+install.packages('treeman')
+```
+
+Version 1.1 is soon to be uploaded to CRAN but can be installed from GitHub using the `devtools` library.
+
+```R
 # install development copy
 library(devtools)
 install_github('dombennett/treeman')
