@@ -16,3 +16,5 @@ mammals[['Homo_sapiens']]
 Bininda-Emonds et al. 2007. The Delayed Rise of Present-Day Mammals. _Nature_, 446(7135): 507-512
 
 Federhen, 2012. The NCBI Taxonomy database. _Nucleic Acids Research_, 40(Database issue):D136-43. doi: 10.1093/nar/gkr1178.
+
+**Next page: [Avian supertree](https://github.com/DomBennett/treeman/wiki/bird-tree)**
