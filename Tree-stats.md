@@ -11,14 +11,15 @@ summary(tree)
 Now we have a tree, we can then use it to access a range of different information.
 
 ```r
-tree['tips']  # return all tips IDs
-tree['nds']  # return all internal node IDs
-tree['all']  # return boths tips and nodes
+tree['tips']   # return all tips IDs
+tree['nds']    # return all internal node IDs
+tree['all']    # return boths tips and nodes
 tree['ntips']  # count all tips
-tree['nnds']  # count all internal nodes
-tree['root']  # identify root node
-tree['pd']  # return phylogenetic diversity
-tree['ply']  # is polytomous?
+tree['nnds']   # count all internal nodes
+tree['root']   # identify root node
+tree['pd']     # return phylogenetic diversity
+tree['ply']    # is polytomous?
+tree['ultr']   # is ultrametric?
 ```
 
 We can also use it to investigate nodes individually using the `[[]]`. To do this, however, we need to know the ID of the node we're interested in.
@@ -32,8 +33,17 @@ The returned `Node` object also has a similar functionality to the tree; we can 
 
 ```r
 node['age']
-# see all available slots
-slotNames(node)
+node['id']
+node['spn']
+node['prid']
+node[ptid']
+node['kids']
+node['nkids']
+node['txnym']
+node['pd']
+node['prdst']
+node['root']
+node['tip']
 ```
 
 These sets of methods make navigating the tree quite easy, particularly for a taxonomically 'informed' tree like the mammalian supertree that comes with the package. This example tree demonstrates how `txnyms` or taxonyms can be added to nodes in a tree to give the tree a taxonomic backbone. This is useful for exploring the tree but also enables makes the extraction from a tree of a particular clade easier (see `getSubtree()`) or it can be used as a basis to add new tips (see `pinTips()`).
@@ -55,13 +65,6 @@ mammals[['n2962']]
 # and extract an ape tree
 apes <- getSubtree(mammals, id='n2962')
 summary(apes)
-```
-
-If you ever forget what information an object contains, remember you can always use `str()` to find out.
-
-```r
-str(tree)
-str(node)
 ```
 
 When using the `[` or `[[` treeman tries to be forgiving. It will suggest what you might be looking for.
