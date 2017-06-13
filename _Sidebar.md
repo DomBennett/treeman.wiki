@@ -35,7 +35,7 @@
 * [manip methods](https://github.com/DomBennett/treeman/wiki/manip-methods)
 * [calc methods](https://github.com/DomBennett/treeman/wiki/calc-methods)
 * [gen methods](https://github.com/DomBennett/treeman/wiki/gen-methods)
-* [misc. methods](https://github.com/DomBennett/treeman/wiki/Misc-methods)
+* [txnym methods](https://github.com/DomBennett/treeman/wiki/txnym-methods)
 
 ## Style and development
 * [Contributing](https://github.com/DomBennett/treeman/wiki/Contributing)
