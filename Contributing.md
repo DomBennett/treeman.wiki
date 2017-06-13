@@ -9,3 +9,5 @@ Areas where I think additional development is necessary are:
 * developing new calc methods to widen treeman's appeal
 
 All functions and classes are tested using the [testthat R package](https://github.com/hadley/testthat). All tests are self-contained and can be found in [/tests/testthat](https://github.com/DomBennett/treeman/tree/master/tests/testthat).
+
+**Next page: [Naming convention](https://github.com/DomBennett/treeman/wiki/Naming-convention)**
