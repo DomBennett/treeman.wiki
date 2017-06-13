@@ -1,3 +1,5 @@
+> [Click here for full working script](https://github.com/DomBennett/treeman/blob/master/other/1_pinning.R)
+
 **Aim**: Add missing tips to a phylogeny
 
 **Ingredients**
@@ -51,8 +53,6 @@ pinned_tree <- updateSlts(pinned_tree)
 ```
 
 ![Pinned tree](https://raw.githubusercontent.com/DomBennett/treeman/master/other/pinning.png)
-
-For the full working script that also plots the resulting tree with APE, click [here](https://github.com/DomBennett/treeman/blob/master/other/1_pinning.R).
 
 **Next page: [Simulating tree growth](https://github.com/DomBennett/treeman/wiki/Simulating)**
 
