@@ -20,6 +20,7 @@ tree['root']   # identify root node
 tree['pd']     # return phylogenetic diversity
 tree['ply']    # is polytomous?
 tree['ultr']   # is ultrametric?
+tree['age']    # return tree age
 ```
 
 We can also use it to investigate nodes individually using the `[[]]`. To do this, however, we need to know the ID of the node we're interested in.
