@@ -11,6 +11,7 @@
 ## Example cases
 * [Pinning tips](https://github.com/DomBennett/treeman/wiki/Pinning-tips)
 * [Simulating](https://github.com/DomBennett/treeman/wiki/Simulating)
+* [Merging large trees](https://github.com/DomBennett/treeman/wiki/Merging-Large-Trees)
 * [Phylogenetic turnover](https://github.com/DomBennett/treeman/wiki/Phylogenetic-turnover)
 
 ## Advanced
