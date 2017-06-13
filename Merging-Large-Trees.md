@@ -1,4 +1,4 @@
-> [Click here for full working script](https://github.com/DomBennett/treeman/blob/master/other/3_turnover.R)
+> [Click here for full working script](https://github.com/DomBennett/treeman/blob/master/other/4_merge.R)
 
 **Aim**
 Combine large trees into a single tree
