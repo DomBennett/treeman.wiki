@@ -8,3 +8,5 @@
 * `calcOvrlp`	- Calculate phylogenetic overlap
 * `calcPhyDv`	- Calculate phylogenetic diversity
 * `calcPrtFrPrp`	- Calculate evolutionary distinctness for part of tree
+
+**Next page: [Generation methods](https://github.com/DomBennett/treeman/wiki/gen-methods)**
