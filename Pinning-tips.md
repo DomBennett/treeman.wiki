@@ -10,7 +10,7 @@
 
 In this case example, we have a large molecular phylogeny (all the mammals) but they're many tips we know of that are missing. To rectify this, we can randomly pin new tips to the tree, constraining where these missing tips are added by lineages determined using an online taxonomic database. To do this we can use the treeman function `pinTips()`.
 
-The first step is to take our missing names (which in this case is all names listed in NCBI but not in the mammalian super tree) and resolve them using online taxonomies in order to get the lineages for each name. For the purposes of this example, this has already been performed, using `taxaResolve()`, and the results can be downloaded online, as shown in the script below. 
+The first step is to take our missing names (which in this case is all names listed in NCBI but not in the mammalian super tree) and resolve them using online taxonomies in order to get the lineages for each name. For the purposes of this example, this has already been performed, using `taxaResolve()`, and the results can be downloaded online, as shown in the script below.
 
 **Steps and code**
 
@@ -53,4 +53,6 @@ pinned_tree <- updateSlts(pinned_tree)
 ![Pinned tree](https://raw.githubusercontent.com/DomBennett/treeman/master/other/pinning.png)
 
 For the full working script that also plots the resulting tree with APE, click [here](https://github.com/DomBennett/treeman/blob/master/other/1_pinning.R).
+
+**Next page: [Simulating tree growth](https://github.com/DomBennett/treeman/wiki/Simulating)**
 
