@@ -1,3 +1,5 @@
+> [Click here for full working script](https://github.com/DomBennett/treeman/blob/master/other/2_simulation.R)
+
 **Aim**: Simulate a tree
 
 **Ingredients**
@@ -77,4 +79,4 @@ plot(as(extnt_tree, 'phylo'), main='Reconstructed')
 
 ![Simulated tree](https://raw.githubusercontent.com/DomBennett/treeman/master/other/simulation.png)
 
-A full script of this process can be found [here](https://github.com/DomBennett/treeman/blob/master/other/2_simulation.R). 
+**Next page: [Measuring community turnover](https://github.com/DomBennett/treeman/wiki/Phylogenetic-turnover)**
