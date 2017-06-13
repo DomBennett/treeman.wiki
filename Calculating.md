@@ -12,4 +12,4 @@ bld_dst <- calcDstBLD(t1, t2, nrmlsd=FALSE)
 
 For a full list of `calc-methods` see this [page](https://github.com/DomBennett/treeman/wiki/calc-methods)
 
-**Back to: [Key stats](https://github.com/DomBennett/treeman/wiki/Tree-stats)**
+**Next page: [Pinning tips](https://github.com/DomBennett/treeman/wiki/Pinning-tips)**
