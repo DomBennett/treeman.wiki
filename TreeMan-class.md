@@ -1,22 +1,28 @@
-'TreeMan' is an S4 class that consists of the following slots:
+`TreeMan` is an S4 class that consists of the following slots:
 
-* `nodelist`    list of nodes
-* `tips`        vector of tip IDs (tids)
-* `ntips`       number of tids
-* `nodes`       vector  of node IDs (nids)
-* `nnodes`      number of nids
-* `all`         vector of nids and tids
-* `nall`        number of nids and tids
-* `root`        vector of root ID(s) (rid)
-* `age`         number, max root to tip distance
-* `pd`          number, total span
-* `ext`         vector of extant tids
-* `exc`         vector of extinct tids
-* `wspn`        logical, with spans or not
-* `ultr`        logical, ultrametric or not
-* `ply`         logical, polytomous or not
-* `tol`         number, tolernace for determing exc
+* `ndlst`           list of nodes
+* `nds`             vector  of node IDs (nids)
+* `nnds`            number of nids
+* `tips`            vector of tip IDs (tids)
+* `ntips`           number of tids
+* `all`             vector of nids and tids
+* `nall`            number of nids and tids
+* `pd`              number, total span
+* `wspn`            logical, with spans or not
+* `wtxnyms`         logical, with taxonyms or not
+* `ply`             logical, polytomous or not
+* `updtd`           logical, slots up-to-date or not
+* `ndmtrx`          NULL or `bigmemory` object
+* `tinds`           vector of integers identifying prinds that are tips
+* `prinds`          vector of integers indicating the pre-node
+* `root`            root ID (rid)
+* `othr_slt_nms`    vector of additional user-defined slots
 
-All slots are automatically updated whenever a `set` or `manip` method is used. It is not recommended that you ever print the `nodelist` to console (it can be very big). These slots can be accessed using `[]` or for development purposes using `@` will be marginally faster.
+All slots are updated whenever a `set` or `manip` method is used. Updating these slots is performed with the `updateSlts()` function. For certain functions, updating will not occur automatically and must be performed manually.  It is not recommended that you ever print the `ndlst` to console (it can be very big). All the slots can be accessed using `[]` or `@`, which will be marginally faster. Note, nodes in the `ndlst` are `list`s and not `Node`s.
 
-Multiple `TreeMan` objects should be stored in a [`TreeMen` object](https://github.com/DomBennett/treeman/wiki/TreeMen-class).
+In addition, there are two pseudo-slots: `ultr` and `age`. Using these within the single square brackets, `[]`, of a tree will respectively determine whether the tree is ultrametric or calculate its age. These are calculated using the `isUltrmtrc()` and `getAge()` functions and are only provided here for sake of completeness.
+
+Using double square brackets, `[[]]` with a tree will extract node information from the `ndlst` and generate a `Node` object.
+
+Whenever a `TreeMan` object is initiated the consistent of the tree is determined using the `fastCheckTreeMan()` function. For a more detailed and thorough check use the `checkNdlst()` function, this will indicate nodes that are incorrect. A `TreeMan` object must have a root, there must be no circularity, each node must only have one pre-node.
+
