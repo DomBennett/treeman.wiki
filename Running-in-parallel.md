@@ -32,3 +32,5 @@ lineages <- getNdsLng(mammals, ids=mammals["tips"], parallel=TRUE)
 ```
 
 Running in parallel will only show a substantial speed-up for very large trees and for certain operations. For small operations -- such as looking up lineages or descendants -- it is probably not recommended. For certain calc* functions it may be. Whenever a treeman function contains the `parallel` argument, it can be run in parallel as above.
+
+**Next page: [The Node Matrix](https://github.com/DomBennett/treeman/wiki/Node-matrix)**
