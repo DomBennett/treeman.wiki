@@ -6,7 +6,7 @@ The `TreeMen` object is an S4 class for holding multiple `TreeMan` objects. It i
 
 The `TreeMen` class can be invoked using either `cTrees()` or `as()`.
 
-```{R}
+```R
 t1 <- randTree(10)
 t2 <- randTree(10)
 # method 1
@@ -14,3 +14,5 @@ trees <- cTrees(t1, t2)
 # method 2
 trees <- as(list(t1, t2), 'TreeMen')
 ```
+
+**Next page: [Get methods](https://github.com/DomBennett/treeman/wiki/get-methods)**
