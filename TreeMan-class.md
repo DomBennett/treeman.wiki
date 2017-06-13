@@ -24,5 +24,7 @@ In addition, there are two pseudo-slots: `ultr` and `age`. Using these within th
 
 Using double square brackets, `[[]]` with a tree will extract node information from the `ndlst` and generate a `Node` object.
 
-Whenever a `TreeMan` object is initiated the consistent of the tree is determined using the `fastCheckTreeMan()` function. For a more detailed and thorough check use the `checkNdlst()` function, this will indicate nodes that are incorrect. A `TreeMan` object must have a root, there must be no circularity, each node must only have one pre-node.
+Whenever a `TreeMan` object is initiated the consistency of the tree is determined using the `fastCheckTreeMan()` function. For a more detailed and thorough check use the `checkNdlst()` function, this will indicate nodes that are incorrect. A `TreeMan` object must have a root, there must be no circularity and each node must only have one pre-node.
+
+**Next page: [TreeMen class](https://github.com/DomBennett/treeman/wiki/TreeMen-class)**
 
