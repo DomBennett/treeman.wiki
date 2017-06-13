@@ -34,6 +34,8 @@
 * [set methods](https://github.com/DomBennett/treeman/wiki/set-methods)
 * [manip methods](https://github.com/DomBennett/treeman/wiki/manip-methods)
 * [calc methods](https://github.com/DomBennett/treeman/wiki/calc-methods)
+* [txnym methods](https://github.com/DomBennett/treeman/wiki/txnym-methods)
+* [misc. methods](https://github.com/DomBennett/treeman/wiki/Misc-methods)
 
 ## Style and development
 * [Contributing](https://github.com/DomBennett/treeman/wiki/Contributing)
