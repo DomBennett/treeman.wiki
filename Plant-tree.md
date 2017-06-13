@@ -15,3 +15,5 @@ plants[['Arabidopsis_thaliana']]
 Durka, W. and Michalski, S.G. 2012. Daphne: a dated phylogeny of a large European flora for phylogenetically informed ecological analyses. _Ecology_ 93:2297–2297.
 
 Federhen, 2012. The NCBI Taxonomy database. _Nucleic Acids Research_, 40(Database issue):D136-43. doi: 10.1093/nar/gkr1178.
+
+**Next page: [Node class](https://github.com/DomBennett/treeman/wiki/Node-class)**
