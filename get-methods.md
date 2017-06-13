@@ -33,3 +33,5 @@
 * `getSubtree`	- Get subtree
 * `getTxnyms`	- Get IDs for nodes represented txnyms
 * `getUnqNds`	- Get unique nodes represented by tips
+
+**Next page: [Set methods](https://github.com/DomBennett/treeman/wiki/set-methods)**
