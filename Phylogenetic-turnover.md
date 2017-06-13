@@ -12,7 +12,7 @@ In this case example, we're interested in understanding how biodiversity changes
 
 **Steps and Code**
 
-First we need to load some functions required for this specific exercise, these are \code{genCommData()} and \code{plotCommData}. These functions are not part of the \code{treeman} package, and so we will need to source them from the internet.
+First we need to load some functions required for this specific exercise, these are `genCommData()` and `plotCommData()`. These functions are not part of the `treeman` package, and so we will need to source them from the internet.
 
 ```R
 library(treeman)
