@@ -46,4 +46,44 @@ prind,id,spn
 2,B,1
 ```
 
+**Tree of Apes**
+
+Reading and writing in `.trmn` is performed with the `readTrmn()` and `writeTrmn()` functions. These functions can read and write multiple trees into a single file. Each tree in the file is determined with the column `tree`. The `.trmn` format must have three of the following columns: `tree`, `print` and `id`. Any file without these will fail to load. To give a real-world example, here is the tree of apes.
+
+
+In addition to the tree structure, taxonyms are stored in the corresponding `.trmn` file.
+
+```
+tree,prind,id,spn,txnym
+1,1,n2961,0,Hominoidea
+1,8,Gorilla_gorilla,12.7,Gorilla
+1,7,Homo_sapiens,9.7,Homo
+1,6,Pan_paniscus,3.9,Pan
+1,6,Pan_troglodytes,3.9,Pan
+1,7,n2938,5.8,Pan
+1,8,n2939,3,Homininae
+1,10,n2940,7,Homininae
+1,10,Pongo_pygmaeus,19.7,Pongo
+1,1,n2942,3.8,Hominidae
+1,16,Hylobates_agilis,4.5,Hylobates
+1,16,Hylobates_lar,4.5,Hylobates
+1,16,Hylobates_moloch,4.5,Hylobates
+1,16,Hylobates_muelleri,4.5,Hylobates
+1,16,Hylobates_pileatus,4.5,Hylobates
+1,18,n2948,0.2,Hylobates
+1,18,Hylobates_klossii,4.7,Hylobates
+1,20,n2950,3.9,Hylobates
+1,20,Hylobates_hoolock,8.6,Hylobates
+1,22,n2952,0.2,Hylobates
+1,22,Hylobates_syndactylus,8.8,Hylobates
+1,28,n2954,0.6,Hylobates
+1,25,Hylobates_concolor,2.8,Hylobates
+1,25,Hylobates_leucogenys,2.8,Hylobates
+1,27,n2957,4.6,Hylobates
+1,27,Hylobates_gabriellae,7.4,Hylobates
+1,28,n2959,2,Hylobates
+1,1,n2960,14.1,Hylobates
+```
+
+
 **Next page: [Mammalian supertree](https://github.com/DomBennett/treeman/wiki/mammal-tree)**
