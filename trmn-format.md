@@ -50,6 +50,7 @@ prind,id,spn
 
 Reading and writing in `.trmn` is performed with the `readTrmn()` and `writeTrmn()` functions. These functions can read and write multiple trees into a single file. Each tree in the file is determined with the column `tree`. The `.trmn` format must have three of the following columns: `tree`, `print` and `id`. Any file without these will fail to load. To give a real-world example, here is the tree of apes.
 
+![apes](https://raw.githubusercontent.com/DomBennett/treeman/master/other/apes.png)
 
 In addition to the tree structure, taxonyms are stored in the corresponding `.trmn` file.
 
