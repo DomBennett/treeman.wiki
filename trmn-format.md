@@ -15,7 +15,7 @@ Let's imagine a simple tree of 5 nodes and 3 tips.
      +----------+ 3
 ```
 
-In `.trmn` format we can encode this tree by identifying all the pre-nodes of every node. By convention, the root node always points to itself. The pre-node or `prinds` column of the format is then just a integer vector of positions in the in vector.
+In `.trmn` format we can encode this tree by identifying all the pre-nodes of every node. By convention, the root node always points to itself. The pre-node or `prinds` column of the format is defined as an ordered vector of integers for each node. The first node points at the first, the second at the first, the third at the first.... etc.
 
 ```
 -------------------------------
@@ -25,5 +25,25 @@ In `.trmn` format we can encode this tree by identifying all the pre-nodes of ev
 -------------------------------
 ```
 
+Additional information about each node can then be added in a `csv` format. For example, we can tip and node labels, branch/span lengths and more.
+
+```
+          +--1--+ 'A'
+          |
+     +-1--+ 'AB'
+     |    |
+     |    +--1--+ 'B
+--1--+ 'root'
+     |
+     +-----2----+ 'C'
+```
+```
+prind,id,spn
+1,root,1
+1,AB,1
+1,C,2
+2,A,1
+2,B,1
+```
 
 **Next page: [Mammalian supertree](https://github.com/DomBennett/treeman/wiki/mammal-tree)**
