@@ -10,7 +10,7 @@ Version 1.1 is currently available on CRAN -- [read current manual with RDocumen
 install.packages('treeman')
 ```
 
-Alternatively, install through GitHub:
+Alternatively, install the development copy through GitHub:
 
 ```R
 # install development copy
