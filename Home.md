@@ -2,17 +2,15 @@
 
 > An R package for manipulating phylogentic trees using an efficient and intuitive S4 class
 
-**_Version 1.1 soon to be released!_**
-
 **Installation**
 
-Version 1.0 is currently available on CRAN -- [read current manual](https://cran.r-project.org/web/packages/treeman/treeman.pdf).
+Version 1.1 is currently available on CRAN -- [read current manual with RDocumentation](https://www.rdocumentation.org/packages/treeman/versions/1.1).
 
 ```r
 install.packages('treeman')
 ```
 
-Version 1.1 is soon to be uploaded to CRAN but can be installed from GitHub using the `devtools` library.
+Alternatively, install through GitHub:
 
 ```R
 # install development copy
