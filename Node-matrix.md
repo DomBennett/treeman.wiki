@@ -75,5 +75,5 @@ tree@ndmtrx <- bigmemory::read.big.matrix(filename=ndmtrx_file,
                                           type='integer', shared=FALSE)
 ```
 
-**Next page: [.trmn file format](https://github.com/DomBennett/treeman/wiki/trmn-format)**
+**Next page: [`ndLabels()`](https://github.com/DomBennett/treeman/wiki/Writing-in-Newick-with-ndLabels())**
 
