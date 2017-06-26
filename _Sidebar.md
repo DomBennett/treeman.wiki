@@ -7,6 +7,7 @@
 * [Setting](https://github.com/DomBennett/treeman/wiki/Setting)
 * [Manipulating](https://github.com/DomBennett/treeman/wiki/Manipulating)
 * [Calculating](https://github.com/DomBennett/treeman/wiki/Calculating)
+* [Taxonyms](https://github.com/DomBennett/treeman/wiki/Taxonyms)
 
 ## Example cases
 * [Pinning tips](https://github.com/DomBennett/treeman/wiki/Pinning-tips)
