@@ -46,7 +46,7 @@ A user can extract and manipulate data using the functions `setNdsSlt()`, `getNd
 "0.95" "0.90" 
 ```
 
-To encode more information in a tree file and for faster reading and writing see the page on the [`.trmn` format](https://github.com/DomBennett/treeman/wiki/trmn-format)
+To encode more information in a tree file and for faster reading and writing see the page on the [`.trmn` format](https://github.com/DomBennett/treeman/wiki/trmn-format). For writing Newick tree files see the on [`ndLabels()`](https://github.com/DomBennett/treeman/wiki/Writing-in-Newick-with-ndLabels())
 
 
 **Converting from APE**
