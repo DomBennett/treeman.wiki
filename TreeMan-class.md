@@ -13,7 +13,7 @@
 * `ply`             logical, polytomous or not
 * `updtd`           logical, slots up-to-date or not
 * `ndmtrx`          NULL or `bigmemory` object
-* `tinds`           vector of integers identifying prinds that are tips
+* `tinds`           vector of integers identifying nodes that are tips
 * `prinds`          vector of integers indicating the pre-node
 * `root`            root ID (rid)
 * `othr_slt_nms`    vector of additional user-defined slots
