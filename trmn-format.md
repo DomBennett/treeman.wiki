@@ -87,4 +87,4 @@ tree,prind,id,spn,txnym
 ```
 
 
-**Next page: [Mammalian supertree](https://github.com/DomBennett/treeman/wiki/mammal-tree)**
+**Next page: [Mammalian supertree](https://github.com/DomBennett/treeman/wiki/ndlst)**
