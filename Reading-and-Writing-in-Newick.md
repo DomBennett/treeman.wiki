@@ -1,0 +1,1 @@
+The Newick tree format is a common text based file format for encoding a phylogenetic tree. 
