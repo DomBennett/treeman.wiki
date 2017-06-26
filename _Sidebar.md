@@ -18,6 +18,7 @@
 ## Advanced
 * [Running in parallel](https://github.com/DomBennett/treeman/wiki/Running-in-parallel)
 * [Node matrix](https://github.com/DomBennett/treeman/wiki/Node-matrix)
+* [ndLabels](https://github.com/DomBennett/treeman/wiki/Writing-in-Newick-with-ndLabels())
 * [.trmn](https://github.com/DomBennett/treeman/wiki/trmn-format)
 
 ## Example datasets
