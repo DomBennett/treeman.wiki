@@ -18,6 +18,7 @@
 * [Running in parallel](https://github.com/DomBennett/treeman/wiki/Running-in-parallel)
 * [Node matrix](https://github.com/DomBennett/treeman/wiki/Node-matrix)
 * [.trmn](https://github.com/DomBennett/treeman/wiki/trmn-format)
+* [Reading and writing in Newick](https://github.com/DomBennett/treeman/wiki/Reading-and-Writing-in-Newick)
 
 ## Example datasets
 * [Mammalian supertree](https://github.com/DomBennett/treeman/wiki/mammal-tree)
