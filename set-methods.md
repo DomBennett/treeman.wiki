@@ -1,4 +1,5 @@
-* `setAge`	-Set the age of a tree
+* `rmOtherSlt`	- Remove user-defined slot
+* `setAge`	- Set the age of a tree
 * `setNdID`	- Set the ID of a node
 * `setNdOther`	- Set a user defined slot
 * `setNdsID`	- Set the IDs of multiple nodes
