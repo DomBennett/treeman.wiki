@@ -15,7 +15,36 @@ tree <- readTree(text="(A:0.1,B:0.2,(C:0.3,D:0.4):0.5);")
 summary(tree)
 ```
 
-`treeman` allows trees to be polytomous/bifurcating, with branch lengths/without branch lengths. Trees must be rooted.
+`treeman` allows trees to be polytomous/bifurcating, with branch lengths/without branch lengths. Trees must be rooted. An unrooted tree is read in with a polytomous root node.
+
+In the Newick format it is common for internal node labels to represent a range of different things (e.g. bootstrap values, taxonomic names). The node label values can be read into the `TreeMan` object and added to a user-defined slot. For example, the below Newick tree has bootstrap support values of 0.95 and 0.90 for the two internal nodes. These can be added to their own slot, `bootstrap`, with the `spcl_slt_nm` argument.
+
+```r
+text <- "(A:0.1,B:0.2,(C:0.3,D:0.4)0.95:0.5)0.90;"
+tree <- readTree(text=text, spcl_slt_nm='bootstrap')
+```
+```r
+> summary(tree)
+Tree (TreeMan Object):
+  + 4 tips
+  + 2 internal nodes
+  + Polytomous
+  + PD 1.5
+  + Root node is "n6"
+  + With additional node slots:
+    [bootstrap]
+> tree['bootstrap']
+     A      B      C      D     n5     n6 
+    NA     NA     NA     NA "0.95" "0.90" 
+```
+
+A user can extract and manipulate data using the functions `setNdsSlt()`, `getNdsSlt()` and `rmOtherSlt()`.
+
+```r
+> getNdsSlt(tree, 'bootstrap', tree['nds'])
+    n5     n6 
+"0.95" "0.90" 
+```
 
 
 **Converting from APE**
