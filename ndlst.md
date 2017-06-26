@@ -37,3 +37,5 @@ Running `checkNdlst()` will reveal where there may be an error.
 ```
 
 Remember a tree in `treeman` cannot have circularity, IDs must all be unique and IDs must contain only alphanumeric characters and _.
+
+**Next page: [Mammalian supertree](https://github.com/DomBennett/treeman/wiki/mammal-tree)**
