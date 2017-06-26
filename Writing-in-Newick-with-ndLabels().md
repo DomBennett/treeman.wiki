@@ -1,6 +1,6 @@
 **Understanding the Newick format**
 
-The Newick tree format is a common text based file format for encoding a phylogenetic tree. Unlike, `.trmn` it can only hold additional information (other than spans) for the internal nodes. For example the below 'tree string' contains branch lengths, tip labels and, for internal nodes, bootstrap support values.
+The Newick tree format is a common text based file format for encoding a phylogenetic tree. The file format can be recognised with the `.tre` ending. Opening a `.tre` file in a text editor will reveal the 'tree string', a series of `(),;` that indicate nodes in a tree. Unlike, `.trmn` it can only hold additional information (other than spans) for the internal nodes. For example the below tree string contains branch lengths, tip labels and, for internal nodes, bootstrap support values.
 
 ```
 (((A:1.0,B:1.0)0.95:1.0,(C:1.0,D:1.0)0.90:1.0)0.95:1.0,E:1.0)1.00:1.0;
@@ -83,3 +83,6 @@ The above results in the following tree string being written.
 ```
 (((A:1,B:1)F:1,(C:1,D:1)G:1)H:1,E:1)I:1;
 ```
+
+
+**Next page: [.trmn file format](https://github.com/DomBennett/treeman/wiki/trmn-format)**
