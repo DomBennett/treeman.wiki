@@ -21,7 +21,13 @@ tree['pd']     # return phylogenetic diversity
 tree['ply']    # is polytomous?
 tree['ultr']   # is ultrametric?
 tree['age']    # return tree age
+tree['spns']   # get all the spans of the tree IDs
+tree['prids']  # get all the IDs of preceding nodes
+tree['ptids']  # get all the IDs of following nodes
+tree['txnym']  # get all the taxonyms of all nodes
 ```
+
+In addition to the above slots, a user can also define their own slots and extract them using `[]`.
 
 We can also use it to investigate nodes individually using the `[[]]`. To do this, however, we need to know the ID of the node we're interested in.
 
