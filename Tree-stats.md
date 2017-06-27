@@ -24,7 +24,7 @@ tree['age']    # return tree age
 tree['spns']   # get all the spans of the tree IDs
 tree['prids']  # get all the IDs of preceding nodes
 tree['ptids']  # get all the IDs of following nodes
-tree['txnym']  # get all the taxonyms of all nodes
+tree['txnyms']  # get all the taxonyms of all nodes
 ```
 
 In addition to the above slots, a user can also define their own slots and extract them using `[]`.
