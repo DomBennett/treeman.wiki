@@ -32,6 +32,8 @@ In addition to the above slots, a user can also define their own slots and extra
 We can also use it to investigate nodes individually using the `[[]]`. To do this, however, we need to know the ID of the node we're interested in.
 
 ```r
+# list internal nodes
+(tree['nds'])
 node <- tree[['n2']]
 (node)
 ```
