@@ -1,3 +1,5 @@
+? Note. The `ndlst` has changed since version 1 
+
 **Seeing the `ndlst`**
 
 The `ndlst` is the central feature of a tree in `treeman`. It is simple a list of nodes, each node of which is also a list. The `ndlst` can be extracted using R's S4 class `@` symbol.
