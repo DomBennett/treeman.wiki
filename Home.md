@@ -4,7 +4,7 @@
 
 **Installation**
 
-Version 1.1 is currently available on CRAN -- [read current manual with RDocumentation](https://www.rdocumentation.org/packages/treeman/versions/1.1).
+Version 1.1 is currently available on CRAN -- [read current manual with RDocumentation](https://www.rdocumentation.org/packages/treeman).
 
 ```r
 install.packages('treeman')
