@@ -8,28 +8,28 @@ The Newick tree format is a common text based file format for encoding a phyloge
 
 All its branch lengths are 1.0, its tips are labelled A, B, C, D and E. Internal nodes occur at every `)`. The bootstrap support values are indicated at these points before the `:` -- which itself indicates the branch length. The support values are thus as follows (from left-right): 0.95, 0.90, 0.95 and 1.00.
 
-Because there is a range of information that can be contained with a `TreeMan` object, the `writeTree()` has a special way for handling what information to store at these points in the tree string, the `ndLabels()` function.
+Because there is a range of information that can be contained within a `TreeMan` object, the `writeTree()` function has a special way for handling what information to store at these points in the tree string -- `ndLabels()`.
 
 **ndLabels()**
 
-The `ndLabels()` function is an argument that can be passed to the `writeTree()` function to control what is printed into the tree string for the internal nodes. If the above tree were read with `readTree()` and then written out again as a file with `writeTree()` the resulting tree string would be missing the bootstrap supports.
+The `ndLabels()` function is an argument that can be passed to the `writeTree()` function to control what is inserted into the tree string for the internal nodes. If the above tree were read with `readTree()` and then written out again as a file with `writeTree()` the resulting tree string would be missing the bootstrap supports.
 
 ```
 (((A:1.0,B:1.0):1.0,(C:1.0,D:1.0):1.0):1.0,E:1.0):1.0;
 ```
 
-This is because by default the `nodeLabels()` be default returns `NULL`.
+This is because by default the `ndLabels()` be default returns `NULL`.
 
 ```r
-nodeLabels <- function(nd) {
+ndLabels <- function(nd) {
    NULL
 }
 ```
 
-To make it return the bootstrap support values, the `nodeLabels()` would instead need to be defined as so.
+To make it return the bootstrap support values, the `ndLabels()` would instead need to be defined as so.
 
 ```r
-nodeLabels <- function(nd) {
+ndLabels <- function(nd) {
    nd[['bootstrap']]
 }
 ```
@@ -63,7 +63,7 @@ $bootstrap
 
 As we can see upon printing the node information directly from the `ndlst`, bootstrap is an available named entry and can be accessed with `nd[['bootstrap']]`.
 
-In the above example, I show how bootstrap information contained already within the nodes' trees can be added to the Newick tree string. The `ndLabels()` function, however, allows a user to define whatever they may like to be placed as internal node labels. For example, the user could insert information contained from elsewhere. E.g. a from a vector of external taxonyms.
+In the above example, I show how bootstrap information contained already within the nodes' trees can be added to the Newick tree string. The `ndLabels()` function, however, allows a user to define whatever they may like to be placed as internal node labels. For example, the user could insert information contained from elsewhere. E.g. a vector of external taxonyms.
 
 ```R
 # txnyms
