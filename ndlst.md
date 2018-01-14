@@ -2,7 +2,7 @@
 
 **Seeing the `ndlst`**
 
-The `ndlst` is the central feature of a tree in `treeman`. It is simple a list of nodes, each node of which is also a list. The `ndlst` can be extracted using R's S4 class `@` symbol.
+The `ndlst` is the central feature of a tree in `treeman`. It is simply a list of nodes, each node of which is also a list. The `ndlst` can be extracted using R's S4 class `@` symbol.
 
 ```R
 > tree <- randTree(10)
@@ -24,7 +24,7 @@ The `treeman` package is designed for a user to manipulate the `ndlst` without t
 
 **Rules of the `ndlst`**
 
-At a minimum requirement, a node in the `ndlst` must always have the following named elements: `id`, `ptid`, `prid` and `spn`. For a tree without branch lengths, the spn in all nodes is 0. Tip nodes can be identified as nodes where `length(nd[['ptid') == 0`. Root nodes can be identifed by `nd[['id']] == nd[['prid']]`. In addition, a node in the `ndlst` can contained any extra named slots of any format. These are termed the user defined slots and can be manipulated with `setNdSlt` and `setNdsSlt` provided their name is added to the `othr_slt_nms` of the `TreeMan` object.
+As a minimum requirement, a node in the `ndlst` must always have the following named elements: `id`, `ptid`, `prid` and `spn`. For a tree without branch lengths the spn in all nodes is 0. Tip nodes can be identified as nodes where `length(nd[['ptid') == 0`. Root nodes can be identified by `nd[['id']] == nd[['prid']]`. In addition, a node in the `ndlst` can contain any extra named slots of any format. These are termed the user defined slots and can be manipulated with `setNdSlt` and `setNdsSlt` provided their name is added to the `othr_slt_nms` of the `TreeMan` object.
 
 If a user is manipulating a tree's `ndlst` directly, it is advisable to always ensure your changes have not corrupted the tree's structure. To do this, you can test your `ndlst` with `checkNdlst()`. For example, let's take a tree and set one of the internal node's prids as one of its ptids.
 
