@@ -4,7 +4,7 @@ Adding or removing tips in the tree, be it individually or as a set process, is 
 # get the mammal supertree
 data(mammals)
 # get just gibbons
-gibbon_ids <- getTxnyms(mammals, 'Hylobates')
+gibbon_ids <- getNdsFrmTxnyms(mammals, 'Hylobates')
 prnt_id <- getPrnt(mammals, ids=gibbon_ids[[1]])
 # prnt_id is the parent of all gibbons
 gibbons <- getSubtree(mammals, id=prnt_id)
