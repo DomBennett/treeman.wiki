@@ -23,6 +23,26 @@ tree <- setTxnyms(tree, txnyms)
 
 A user could alternatively, define each of the node taxonyms manually or through a different resource. The `txnyms` vector need not represent all the nodes. Interrogating the lineages of a tree where not all the nodes have a taxonym may, however, cause issues.
 
+To add taxonyms from a Newick file, a user can make use of the `spcl_slt_nm` argument in `readTree()`.
+
+```r
+# Example Newick tree, where the node labels are taxonomic lineage names
+text <- "(genus1_species1:0.1,genus1_species2:0.2,(genus2_species3:0.3,genus2_species4:0.4)subfamily1:0.5)family1;"
+
+#  Read in the tree, assigning the node labels to a special slotname 
+tree <- readTree(text=text, spcl_slt_nm='taxonomic_info')
+txnyms <- tree['taxonomic_info']
+
+# Generate a `txnyms`-like list
+best_guess_genus_names <- gsub(replacement = "", pattern = "_.*$", x = names(txnyms))
+txnyms[is.na(txnyms)] <- best_guess_genus_names[is.na(txnyms)]
+tree <- setTxnyms(tree, txnyms)
+
+# Clean-up and check
+tree <- rmOtherSlt(tree = tree, slt_nm = "taxonomic_info")
+summary(tree)
+```
+
 **Using taxonyms**
 
 With taxonyms added to a tree you can use them to identify nodes of interest or generate lineages.
